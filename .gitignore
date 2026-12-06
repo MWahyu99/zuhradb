@@ -1,0 +1,31 @@
+# Lindungi source code server Rust & artefak build
+zuhradb-server/
+
+# Database benchmark & data uji lokal
+lancedb_uu_bench/
+qdrant_bench_db/
+zuhradb_data/
+test_prod_data/
+dokumen_pdf/
+*.wal
+*.snap
+*.pdf
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+# Binary engine DLL & raw index data files
+*.dll
+*.exe
+*.so
+*.dylib
+*.bin
+*.zuhut
+reindex_local.py
